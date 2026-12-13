@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" role="img" aria-labelledby="t">
+  <title id="t">National Hackathon for Innovation in Volunteer Work: first place at wilaya level with 97 out of 100, first place at regional level for Eastern Algeria with 90 out of 100</title>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e8d3a2"/><stop offset="1" stop-color="#c8a560"/></linearGradient></defs>
+  <style>text{font-family:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}</style>
+  <g>
+    <rect width="628" height="250" rx="20" fill="#0f1219"/>
+    <circle cx="125" cy="125" r="70" fill="none" stroke="#262b37" stroke-width="10"/>
+    <circle cx="125" cy="125" r="70" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="97 100" transform="rotate(-90 125 125)"/>
+    <text x="125" y="141" text-anchor="middle" font-size="46" font-weight="700" fill="#fafaf8">97</text>
+    <text x="236" y="112" font-size="36" font-weight="700" fill="#fafaf8">First place</text>
+    <text x="236" y="150" font-size="23" fill="#e8d3a2">Wilaya level</text>
+    <text x="236" y="184" font-size="20" fill="#a9b0bd">97 out of 100</text>
+  </g>
+  <g transform="translate(652)">
+    <rect width="628" height="250" rx="20" fill="#0f1219"/>
+    <circle cx="125" cy="125" r="70" fill="none" stroke="#262b37" stroke-width="10"/>
+    <circle cx="125" cy="125" r="70" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="90 100" transform="rotate(-90 125 125)"/>
+    <text x="125" y="141" text-anchor="middle" font-size="46" font-weight="700" fill="#fafaf8">90</text>
+    <text x="236" y="112" font-size="36" font-weight="700" fill="#fafaf8">First place</text>
+    <text x="236" y="150" font-size="23" fill="#e8d3a2">Regional level, Eastern Algeria</text>
+    <text x="236" y="184" font-size="20" fill="#a9b0bd">90 out of 100</text>
+  </g>
+</svg>
