@@ -33,7 +33,7 @@ I design and build complete web products, from the database to the interface. I'
   </tr>
 </table>
 
-I also co-develop **AIAVOCAT**, a privacy-first legal AI assistant for Algerian lawyers, and built [**natiq-ia**](https://github.com/mouaadsenouci/natiq-ia), an API that scores Arabic pronunciation.
+I also co-develop **AIAVOCAT**, a privacy-first legal AI assistant for Algerian lawyers, and built [**natiq-ia**](https://github.com/senoucimouaad/natiq-ia), an API that scores Arabic pronunciation.
 
 Most of my product code is private. I'm happy to walk you through it: [send me an email](mailto:senoucimouaad@gmail.com).
 
