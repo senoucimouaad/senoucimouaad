@@ -14,22 +14,30 @@ I design and build complete web products, from the database to the interface. I'
       <p>A live SaaS that lets retail and wholesale stores run products, inventory and sales from one place, with analytics and sales goals. In Arabic, and installable like an app.</p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://aims-alpha-ten.vercel.app/"><img src="assets/aims.webp" width="100%" alt="AIMS home page in Arabic"></a>
+      <h3><a href="https://aims-alpha-ten.vercel.app/">AIMS</a></h3>
+      <p>A volunteer health-solidarity platform for chronic patients in Algeria: a community for every disease, a health map, home-care requests and blood-donation appeals. Live, in its pilot phase in Tébessa.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://badir-dz-production.up.railway.app"><img src="assets/badir-dz.webp" width="100%" alt="Badir DZ home page in Arabic"></a>
       <h3><a href="https://badir-dz-production.up.railway.app">Badir DZ</a></h3>
       <p>A volunteering platform for Algeria: a smart map of initiatives, blood-donation calls and verified certificates. I designed and built it on my own; a working prototype is online.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://axora-landing-zeta.vercel.app/"><img src="assets/axora-company.webp" width="100%" alt="Axora company website in Arabic"></a>
       <h3><a href="https://axora-landing-zeta.vercel.app/">Axora website</a></h3>
       <p>The company's site, with a product showcase and an admin panel behind it for products, leads and content.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://dzeditex.netlify.app/"><img src="assets/editex.webp" width="100%" alt="EditEx portfolio website"></a>
       <h3><a href="https://dzeditex.netlify.app/">EditEx</a></h3>
       <p>A one-page portfolio for a gaming video editor, with a video gallery that filters by pace.</p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
