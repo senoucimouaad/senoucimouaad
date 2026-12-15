@@ -37,7 +37,11 @@ I design and build complete web products, from the database to the interface. I'
       <h3><a href="https://dzeditex.netlify.app/">EditEx</a></h3>
       <p>A one-page portfolio for a gaming video editor, with a video gallery that filters by pace.</p>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://logiroute-b2b.vercel.app/"><img src="assets/logiroute.webp" width="100%" alt="LogiRoute B2B home page in Arabic with the price calculator"></a>
+      <h3><a href="https://logiroute-b2b.vercel.app/">LogiRoute B2B</a></h3>
+      <p>A freight marketplace built for a client: factories book space on trucks returning empty and pay only for their pallets, with live tracking and QR-confirmed delivery. NestJS and PostGIS API, Next.js platform and a Flutter driver app.</p>
+    </td>
   </tr>
 </table>
 
